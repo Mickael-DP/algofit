@@ -1,20 +1,20 @@
 import {
-    BorderRadius,
-    Colors,
-    Fonts,
-    Shadows,
-    Spacing,
+  BorderRadius,
+  Colors,
+  Fonts,
+  Shadows,
+  Spacing,
 } from "@/constants/theme";
 import { useTheme } from "@/hooks/use-theme";
-import { ExerciceDetail } from "@/utils/exerciceDetails";
 import {
-    Modal,
-    Pressable,
-    ScrollView,
-    StyleSheet,
-    Text,
-    View,
+  Modal,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
 } from "react-native";
+import type { ExerciceDetail } from "../../data";
 
 interface ExerciceModalProps {
   visible: boolean;

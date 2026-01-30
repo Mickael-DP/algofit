@@ -6,8 +6,6 @@ import {
   Spacing,
 } from "@/constants/theme";
 import { useTheme } from "@/hooks/use-theme";
-import { exerciceDetailsDB } from "@/utils/exerciceDetails";
-import { hapticFeedback } from "@/utils/haptics";
 import { useState } from "react";
 import {
   Alert,
@@ -19,10 +17,12 @@ import {
   View,
 } from "react-native";
 import Animated, { FadeInDown, FadeInUp } from "react-native-reanimated";
-import { exportPDF } from "../utils/pdfGenerator";
-import { Programme } from "../utils/types";
-import ExerciceModal from "./ExerciceModal";
-import { IconSymbol } from "./ui/icon-symbol";
+import { exerciceDetailsDB } from "../../data";
+import type { Programme } from "../../types";
+import { hapticFeedback } from "../../utils/haptics";
+import { exportPDF } from "../../utils/pdfGenerator";
+import { IconSymbol } from "../ui/icon-symbol";
+import { ExerciceModal } from "./";
 
 interface Props {
   programme: Programme;

@@ -14,8 +14,8 @@ import Animated, {
   FadeInUp,
   ZoomIn,
 } from "react-native-reanimated";
-import { Jours, Niveau, Objectif } from "../utils/types";
-import { IconSymbol } from "./ui/icon-symbol";
+import type { Jours, Niveau, Objectif } from "../../types";
+import { IconSymbol } from "../ui/icon-symbol";
 
 interface Props {
   niveau: Niveau;

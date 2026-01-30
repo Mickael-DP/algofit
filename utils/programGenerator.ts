@@ -1,12 +1,11 @@
 // utils/programGenerator.ts
-import { configurationsEntrainement } from "./configs";
-import { exercicesParNiveau } from "./exercices";
+import { configurationsEntrainement, exercicesParNiveau } from "../data";
+import type { Jours, Niveau, Objectif, Programme } from "../types";
 import {
   creerProgramme3Jours,
   creerProgramme4Jours,
   creerProgramme5Ou6Jours,
 } from "./templates";
-import { Jours, Niveau, Objectif, Programme } from "./types";
 
 export const generateWorkout = (
   niveau: Niveau,

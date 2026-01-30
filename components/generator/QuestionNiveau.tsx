@@ -9,8 +9,8 @@ import { useTheme } from "@/hooks/use-theme";
 import { hapticFeedback } from "@/utils/haptics";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import Animated, { FadeInDown, FadeInUp } from "react-native-reanimated";
-import { Niveau } from "../utils/types";
-import { IconSymbol } from "./ui/icon-symbol";
+import type { Niveau } from "../../types";
+import { IconSymbol } from "../ui/icon-symbol";
 
 interface Props {
   onSelect: (niveau: Niveau) => void;

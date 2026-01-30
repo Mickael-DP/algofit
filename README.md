@@ -23,7 +23,7 @@ AlgoFit est une application mobile développée avec **Expo** et **React Native*
 ### Étapes
 1. **Cloner le projet**
    ```bash
-   git clone https://github.com/votre-compte/workout-generator.git
+   git clone https://github.com/Mickael-DP/algofit.git
    cd workout-generator
    ```
 
@@ -33,9 +33,23 @@ AlgoFit est une application mobile développée avec **Expo** et **React Native*
    ```
 
 3. **Lancer l'application**
+   
+   **Option 1 : Mode développement avec tunnel (Recommandé)**
    ```bash
-   npx expo start
+   npm run dev
    ```
+   > Utilise le tunnel Expo pour se connecter depuis n'importe quel réseau. Idéal si ton téléphone et ton ordinateur ne sont pas sur le même WiFi.
+
+   **Option 2 : Mode local**
+   ```bash
+   npm start
+   ```
+   > Plus rapide, mais nécessite que ton téléphone et ton ordinateur soient sur le même réseau WiFi.
+
+4. **Scanner le QR Code**
+   - Ouvre **Expo Go** sur ton téléphone
+   - Scanne le QR code affiché dans le terminal
+   - L'application se chargera automatiquement
 
 ## 🛠 Stack Technique
 
@@ -50,21 +64,46 @@ AlgoFit est une application mobile développée avec **Expo** et **React Native*
 ## 🏗 Structure du Projet
 
 ```text
-├── app/              # Navigation et écrans (Expo Router)
-├── assets/           # Images, polices et logos
-├── components/       # Composants UI atomiques et complexes
-├── constants/        # Thèmes, couleurs et dimensions
-├── hooks/            # Logique réutilisable (Thème, Auth, etc.)
-├── utils/            # Algorithmes de génération et services (PDF)
-└── tsconfig.json     # Configuration TypeScript
+├── app/                    # Navigation et écrans (Expo Router)
+│   └── (tabs)/            # Écrans avec navigation par onglets
+├── assets/                # Images, polices et logos
+├── components/            # Composants UI organisés par fonction
+│   ├── generator/         # Composants du wizard de génération
+│   ├── programme/         # Affichage et export du programme
+│   ├── layout/            # Composants de mise en page (Theme, etc.)
+│   └── ui/                # Composants UI atomiques
+├── constants/             # Thèmes, couleurs et dimensions
+├── data/                  # Données statiques (exercices, configs)
+├── hooks/                 # Hooks personnalisés (useWorkoutGenerator, etc.)
+├── types/                 # Types TypeScript centralisés
+├── utils/                 # Algorithmes de génération et services (PDF)
+└── tsconfig.json          # Configuration TypeScript
 ```
+
+## 📜 Scripts Disponibles
+
+```bash
+npm run dev        # Lance avec tunnel (recommandé pour mobile)
+npm start          # Lance en mode local
+npm run android    # Lance sur émulateur Android
+npm run ios        # Lance sur simulateur iOS
+npm run web        # Lance dans le navigateur
+npm run lint       # Vérifie le code avec ESLint
+```
+
+## 🎨 Architecture
+
+Le projet suit une architecture modulaire avec :
+- **Barrel Exports** : Imports simplifiés via des fichiers `index.ts`
+- **Types Centralisés** : Tous les types dans le dossier `types/`
+- **Séparation des Responsabilités** : Logique métier dans `hooks/`, données dans `data/`, UI dans `components/`
 
 ## 🔮 Évolutions Futures
 
-- [ ] Ajout d'un historique des entraînements.
-- [ ] Chronomètre intégré pour les temps de repos.
-- [ ] Personnalisation avancée du matériel disponible (Poids de corps, Altères uniquement, Salle complète).
-- [ ] IA plus poussée pour ajuster le programme en fonction du feedback utilisateur après chaque séance.
+- [ ] Ajout d'un historique des entraînements
+- [ ] Personnalisation avancée du matériel disponible (Poids de corps, Haltères uniquement, Salle complète)
+- [ ] IA plus poussée pour ajuster le programme en fonction du feedback utilisateur après chaque séance
+- [ ] Variété dans la sélection des exercices (randomisation intelligente)
 
 ---
 Développé par [Mickael DP](https://github.com/Mickael-DP)

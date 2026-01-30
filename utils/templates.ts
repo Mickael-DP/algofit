@@ -1,11 +1,11 @@
 // utils/templates.ts
-import {
+import type {
   ConfigEntrainement,
   ExercicesParGroupe,
   Jours,
   Niveau,
   Seance,
-} from "./types";
+} from "../types";
 
 export const creerProgramme3Jours = (
   exercices: ExercicesParGroupe,

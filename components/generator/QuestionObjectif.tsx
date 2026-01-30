@@ -13,32 +13,47 @@ import Animated, {
   FadeInLeft,
   FadeInUp,
 } from "react-native-reanimated";
-import { Jours } from "../utils/types";
-import { IconSymbol } from "./ui/icon-symbol";
+import type { Objectif } from "../../types";
+import { IconSymbol } from "../ui/icon-symbol";
 
 interface Props {
-  onSelect: (jours: Jours) => void;
+  onSelect: (objectif: Objectif) => void;
   onBack: () => void;
 }
 
-export default function QuestionJours({ onSelect, onBack }: Props) {
+export default function QuestionObjectif({ onSelect, onBack }: Props) {
   const { colorScheme } = useTheme();
   const colors = Colors[colorScheme];
 
-  const joursOptions: { value: Jours; label: string; description: string }[] = [
-    {
-      value: "3",
-      label: "3 jours",
-      description: "Full body ou Push/Pull/Legs",
-    },
-    { value: "4", label: "4 jours", description: "Upper/Lower ou PPL" },
-    { value: "5", label: "5 jours", description: "Bro split classique" },
-    { value: "6", label: "6 jours", description: "Programme intensif" },
-  ];
+  const objectifOptions: {
+    value: Objectif;
+    icon: string;
+    label: string;
+    description: string;
+  }[] = [
+      {
+        value: "muscle",
+        icon: "figure.arms.open",
+        label: "Prise de muscle",
+        description: "8-12 reps, volume modéré",
+      },
+      {
+        value: "force",
+        icon: "figure.strengthtraining.traditional",
+        label: "Gain de force",
+        description: "3-6 reps, charges lourdes",
+      },
+      {
+        value: "perte",
+        icon: "flame.fill",
+        label: "Perte de poids",
+        description: "12-20 reps, repos courts",
+      },
+    ];
 
-  const handleSelect = (jours: Jours) => {
+  const handleSelect = (objectif: Objectif) => {
     hapticFeedback.light();
-    onSelect(jours);
+    onSelect(objectif);
   };
 
   const handleBack = () => {
@@ -56,7 +71,7 @@ export default function QuestionJours({ onSelect, onBack }: Props) {
             { color: colors.text, fontFamily: Fonts.title },
           ]}
         >
-          COMBIEN DE JOURS PAR SEMAINE ?
+          QUEL EST TON OBJECTIF ?
         </Animated.Text>
         <Animated.Text
           entering={FadeInUp.duration(400).delay(100)}
@@ -65,11 +80,11 @@ export default function QuestionJours({ onSelect, onBack }: Props) {
             { color: colors.textSecondary, fontFamily: Fonts.body },
           ]}
         >
-          Sois réaliste avec ton emploi du temps
+          On adaptera ton programme en fonction
         </Animated.Text>
 
         <View style={styles.optionsContainer}>
-          {joursOptions.map((option, index) => (
+          {objectifOptions.map((option, index) => (
             <Animated.View
               key={option.value}
               entering={FadeInDown.duration(400).delay(200 + index * 100)}
@@ -85,17 +100,20 @@ export default function QuestionJours({ onSelect, onBack }: Props) {
                 ]}
                 onPress={() => handleSelect(option.value)}
               >
-                <View style={styles.optionHeader}>
-                  <IconSymbol name="calendar" size={24} color={colors.tint} />
-                  <Text
-                    style={[
-                      styles.optionTitle,
-                      { color: colors.text, fontFamily: Fonts.titleSemiBold },
-                    ]}
-                  >
-                    {option.label}
-                  </Text>
-                </View>
+                <IconSymbol
+                  name={option.icon as any}
+                  size={40}
+                  color={colors.tint}
+                  style={styles.icon}
+                />
+                <Text
+                  style={[
+                    styles.optionTitle,
+                    { color: colors.text, fontFamily: Fonts.titleSemiBold },
+                  ]}
+                >
+                  {option.label}
+                </Text>
                 <Text
                   style={[
                     styles.optionDescription,
@@ -109,7 +127,7 @@ export default function QuestionJours({ onSelect, onBack }: Props) {
           ))}
         </View>
 
-        <Animated.View entering={FadeInLeft.duration(400).delay(600)}>
+        <Animated.View entering={FadeInLeft.duration(400).delay(500)}>
           <TouchableOpacity style={styles.backButton} onPress={handleBack}>
             <IconSymbol
               name="chevron.left"
@@ -159,20 +177,19 @@ const styles = StyleSheet.create({
     padding: Spacing.lg,
     borderRadius: BorderRadius.md,
     borderWidth: 2,
-  },
-  optionHeader: {
-    flexDirection: "row",
     alignItems: "center",
-    gap: Spacing.sm,
-    marginBottom: 5,
+  },
+  icon: {
+    marginBottom: Spacing.sm,
   },
   optionTitle: {
     fontSize: 20,
     fontWeight: "bold",
+    marginBottom: 5,
   },
   optionDescription: {
     fontSize: 14,
-    marginLeft: 32,
+    textAlign: "center",
   },
   backButton: {
     marginTop: Spacing.xl,

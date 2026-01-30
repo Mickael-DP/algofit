@@ -1,6 +1,6 @@
 // utils/exercices.ts
 
-import { ExercicesParGroupe, Niveau } from "./types";
+import type { ExercicesParGroupe, Niveau } from "../types";
 
 export const exercicesParNiveau: Record<Niveau, ExercicesParGroupe> = {
   debutant: {
@@ -35,6 +35,7 @@ export const exercicesParNiveau: Record<Niveau, ExercicesParGroupe> = {
       "Extension poulie barre",
       "Dips assistés",
     ],
+    abdos: ["Crunch machine", "Planche", "Relevé de jambes"],
   },
   intermediaire: {
     pectoraux: [
@@ -64,6 +65,7 @@ export const exercicesParNiveau: Record<Niveau, ExercicesParGroupe> = {
     ],
     biceps: ["Curl barre EZ", "Curl haltères", "Curl marteau"],
     triceps: ["Dips", "Extension poulie", "Barre au front haltères"],
+    abdos: ["Crunch", "Planche", "Russian twist", "Relevé de jambes"],
   },
   avance: {
     pectoraux: [
@@ -93,5 +95,6 @@ export const exercicesParNiveau: Record<Niveau, ExercicesParGroupe> = {
     ],
     biceps: ["Curl barre", "Curl incliné", "Curl concentration"],
     triceps: ["Dips lestés", "Développé serré", "Extension barre au front"],
+    abdos: ["Ab wheel", "Planche lestée", "Dragon flag", "Hanging leg raises"],
   },
 };

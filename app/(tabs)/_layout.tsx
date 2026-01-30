@@ -1,7 +1,7 @@
 import { Tabs } from "expo-router";
 import React from "react";
 
-import ThemeToggle from "@/components/ThemeToggle";
+import { ThemeToggle } from "@/components/layout";
 import { Colors } from "@/constants/theme";
 import { useTheme } from "@/hooks/use-theme";
 

@@ -1,5 +1,5 @@
 // utils/configs.ts
-import { ConfigEntrainement, Niveau, Objectif } from "./types";
+import type { ConfigEntrainement, Niveau, Objectif } from "../types";
 
 export const configurationsEntrainement: Record<
   Niveau,

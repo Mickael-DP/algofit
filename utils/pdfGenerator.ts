@@ -1,6 +1,6 @@
 import * as Print from "expo-print";
 import * as Sharing from "expo-sharing";
-import { Programme } from "./types";
+import type { Programme } from "../types";
 
 const getNiveauLabel = (niveau: string) => {
   const labels: Record<string, string> = {
@@ -186,25 +186,25 @@ export async function generatePDF(programme: Programme) {
   </div>
   
   ${programme.programme
-    .map(
-      (seance) => `
+      .map(
+        (seance) => `
     <div class="seance">
       <div class="seance-title">${seance.jour}</div>
       ${seance.exercices
-        .map(
-          (exercice) => `
+            .map(
+              (exercice) => `
         <div class="exercice">
           <div class="exercice-nom">${exercice.nom}</div>
           <div class="exercice-details">${exercice.series} séries × ${exercice.reps} reps</div>
           <div class="exercice-repos">Repos : ${exercice.repos}</div>
         </div>
       `,
-        )
-        .join("")}
+            )
+            .join("")}
     </div>
   `,
-    )
-    .join("")}
+      )
+      .join("")}
   
   <div class="footer">
     <div class="footer-text">Généré le ${new Date().toLocaleDateString("fr-FR")}</div>

@@ -1,13 +1,15 @@
 // App.tsx
 import { useState } from "react";
-import AffichageProgramme from "../../components/AffichageProgramme";
-import Bienvenue from "../../components/Bienvenue";
-import QuestionJours from "../../components/QuestionJours";
-import QuestionNiveau from "../../components/QuestionNiveau";
-import QuestionObjectif from "../../components/QuestionObjectif";
-import RecapitulatifGeneration from "../../components/RecapitulatifGeneration";
+import {
+  Bienvenue,
+  QuestionJours,
+  QuestionNiveau,
+  QuestionObjectif,
+  RecapitulatifGeneration,
+} from "../../components/generator";
+import { AffichageProgramme } from "../../components/programme";
+import type { Jours, Niveau, Objectif, Programme } from "../../types";
 import { generateWorkout } from "../../utils/programGenerator";
-import { Jours, Niveau, Objectif, Programme } from "../../utils/types";
 
 type Etape =
   | "bienvenue"
