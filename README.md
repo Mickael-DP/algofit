@@ -1,50 +1,70 @@
-# Welcome to your Expo app 👋
+# AlgoFit ⚡️ Ton Coach IA Personnel
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+AlgoFit est une application mobile développée avec **Expo** et **React Native** qui génère des programmes d'entraînement personnalisés en quelques secondes. Finies les recherches interminables pour savoir quoi faire à la salle : AlgoFit s'occupe de tout en fonction de ton niveau, de tes objectifs et de tes disponibilités.
 
-## Get started
+![Design Preview](assets/images/logo-algoFit.png)
 
-1. Install dependencies
+## ✨ Fonctionnalités
 
+- **Génération Intelligente** : Algorithme sur-mesure basé sur le volume de travail optimal pour chaque petit ou grand groupe musculaire.
+- **Expérience Premium** : Interface fluide avec des animations complexes (`react-native-reanimated`) et des retours haptiques pour une sensation "native".
+- **Multi-Objectifs** : Que tu cherches la prise de masse, le gain de force ou la perte de poids, AlgoFit adapte le nombre de séries, les répétitions et les temps de repos.
+- **Base de données d'exercices** : Accès instantané aux détails et instructions pour chaque exercice.
+- **Export PDF** : Partage ou imprime ton programme directement depuis l'application.
+- **Dark Mode Natif** : Un design agressif et moderne (Jaune Volt & Anthracite) parfaitement optimisé pour l'entraînement.
+
+## 🚀 Installation & Lancement
+
+### Prérequis
+- Node.js (Version LTS recommandée)
+- npm ou yarn
+- Expo Go sur ton smartphone (optionnel mais recommandé pour les tests physiques)
+
+### Étapes
+1. **Cloner le projet**
+   ```bash
+   git clone https://github.com/votre-compte/workout-generator.git
+   cd workout-generator
+   ```
+
+2. **Installer les dépendances**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Lancer l'application**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## 🛠 Stack Technique
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **Framework** : [Expo](https://expo.dev) / [React Native](https://reactnative.dev)
+- **Langage** : [TypeScript](https://www.typescriptlang.org)
+- **Animations** : [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/)
+- **Navigation** : [Expo Router](https://docs.expo.dev/router/introduction/) (File-based routing)
+- **Feedback** : [Expo Haptics](https://docs.expo.dev/versions/latest/sdk/haptics/)
+- **Icônes** : [SF Symbols](https://developer.apple.com/sf-symbols/) via Expo Symbols
+- **PDF** : [Expo Print](https://docs.expo.dev/versions/latest/sdk/print/)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🏗 Structure du Projet
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+├── app/              # Navigation et écrans (Expo Router)
+├── assets/           # Images, polices et logos
+├── components/       # Composants UI atomiques et complexes
+├── constants/        # Thèmes, couleurs et dimensions
+├── hooks/            # Logique réutilisable (Thème, Auth, etc.)
+├── utils/            # Algorithmes de génération et services (PDF)
+└── tsconfig.json     # Configuration TypeScript
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🔮 Évolutions Futures
 
-## Learn more
+- [ ] Ajout d'un historique des entraînements.
+- [ ] Chronomètre intégré pour les temps de repos.
+- [ ] Personnalisation avancée du matériel disponible (Poids de corps, Altères uniquement, Salle complète).
+- [ ] IA plus poussée pour ajuster le programme en fonction du feedback utilisateur après chaque séance.
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+Développé par [Mickael DP](https://github.com/Mickael-DP)
