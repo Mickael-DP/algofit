@@ -1,104 +1,91 @@
-// App.tsx
-import { useState } from "react";
+// app/(tabs)/index.tsx
 import {
   Bienvenue,
   QuestionJours,
   QuestionNiveau,
   QuestionObjectif,
   RecapitulatifGeneration,
-} from "../../components/generator";
-import { AffichageProgramme } from "../../components/programme";
-import type { Jours, Niveau, Objectif, Programme } from "../../types";
-import { generateWorkout } from "../../utils/programGenerator";
+} from "@/components/generator";
+import { AffichageProgramme } from "@/components/programme";
+import { Colors } from "@/constants/theme";
+import { useTheme } from "@/hooks/use-theme";
+import { useWorkoutGenerator } from "@/hooks/useWorkoutGenerator";
+import { ActivityIndicator, StyleSheet, View } from "react-native";
 
-type Etape =
-  | "bienvenue"
-  | "niveau"
-  | "jours"
-  | "objectif"
-  | "recap"
-  | "programme";
+export default function TabOneScreen() {
+  const { colorScheme } = useTheme();
+  const colors = Colors[colorScheme];
 
-export default function App() {
-  const [etape, setEtape] = useState<Etape>("bienvenue");
-  const [niveau, setNiveau] = useState<Niveau | null>(null);
-  const [jours, setJours] = useState<Jours | null>(null);
-  const [objectif, setObjectif] = useState<Objectif | null>(null);
-  const [programme, setProgramme] = useState<Programme | null>(null);
+  const {
+    etape,
+    niveau,
+    jours,
+    objectif,
+    programme,
+    isLoading,
+    handleNiveauSelect,
+    handleJoursSelect,
+    handleObjectifSelect,
+    handleGenerate,
+    handleReset,
+    handleStartNewWorkout,
+    handleBack,
+  } = useWorkoutGenerator();
 
-  const handleNiveauSelect = (selectedNiveau: Niveau) => {
-    setNiveau(selectedNiveau);
-    setEtape("jours");
-  };
-
-  const handleJoursSelect = (selectedJours: Jours) => {
-    setJours(selectedJours);
-    setEtape("objectif");
-  };
-
-  const handleObjectifSelect = (selectedObjectif: Objectif) => {
-    setObjectif(selectedObjectif);
-    setEtape("recap");
-  };
-
-  const handleGenerate = () => {
-    if (niveau && jours && objectif) {
-      const workout = generateWorkout(niveau, jours, objectif);
-      setProgramme(workout);
-      setEtape("programme");
-    }
-  };
-
-  const handleReset = () => {
-    setEtape("bienvenue");
-    setNiveau(null);
-    setJours(null);
-    setObjectif(null);
-    setProgramme(null);
-  };
-
-  if (etape === "bienvenue") {
-    return <Bienvenue onStart={() => setEtape("niveau")} />;
-  }
-
-  // Navigation
-  if (etape === "niveau") {
-    return <QuestionNiveau onSelect={handleNiveauSelect} />;
-  }
-
-  if (etape === "jours") {
+  if (isLoading) {
     return (
-      <QuestionJours
-        onSelect={handleJoursSelect}
-        onBack={() => setEtape("niveau")}
-      />
+      <View
+        style={[
+          styles.loadingContainer,
+          { backgroundColor: colors.background },
+        ]}
+      >
+        <ActivityIndicator size="large" color={colors.tint} />
+      </View>
     );
   }
 
-  if (etape === "objectif") {
-    return (
-      <QuestionObjectif
-        onSelect={handleObjectifSelect}
-        onBack={() => setEtape("jours")}
-      />
-    );
-  }
+  switch (etape) {
+    case "bienvenue":
+      return <Bienvenue onStart={handleStartNewWorkout} />;
 
-  if (etape === "recap" && niveau && jours && objectif) {
-    return (
-      <RecapitulatifGeneration
-        niveau={niveau}
-        jours={jours}
-        objectif={objectif}
-        onGenerate={handleGenerate}
-        onBack={() => setEtape("objectif")}
-      />
-    );
-  }
+    case "niveau":
+      return <QuestionNiveau onSelect={handleNiveauSelect} />;
 
-  if (etape === "programme" && programme) {
-    return <AffichageProgramme programme={programme} onReset={handleReset} />;
-  }
+    case "jours":
+      return <QuestionJours onSelect={handleJoursSelect} onBack={handleBack} />;
 
-  return <Bienvenue onStart={() => setEtape("niveau")} />;
+    case "objectif":
+      return (
+        <QuestionObjectif onSelect={handleObjectifSelect} onBack={handleBack} />
+      );
+
+    case "recap":
+      if (!niveau || !jours || !objectif)
+        return <Bienvenue onStart={handleStartNewWorkout} />;
+      return (
+        <RecapitulatifGeneration
+          niveau={niveau}
+          jours={jours}
+          objectif={objectif}
+          onGenerate={handleGenerate}
+          onBack={handleBack}
+        />
+      );
+
+    case "programme":
+      if (!programme) return <Bienvenue onStart={handleStartNewWorkout} />;
+      return <AffichageProgramme programme={programme} onReset={handleReset} />;
+
+    default:
+      return <Bienvenue onStart={handleStartNewWorkout} />;
+  }
 }
+
+const styles = StyleSheet.create({
+  loadingContainer: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+});

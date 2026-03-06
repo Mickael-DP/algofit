@@ -50,6 +50,18 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2738ce96-1362-4b5d-b40e-dbc6f84e5ad6"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/2738ce96-1362-4b5d-b40e-dbc6f84e5ad6"
     }
   }
 }
