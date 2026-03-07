@@ -723,4 +723,818 @@ export const exerciceDetailsDB: Record<string, ExerciceDetail> = {
       "Barre EZ recommandée",
     ],
   },
+
+  // ─── PECTORAUX (nouveaux) ───────────────────────────────────────────────────
+  "Développé décliné machine": {
+    nom: "Développé décliné machine",
+    description:
+      "Développé couché sur banc décliné à la machine. Cible les pectoraux inférieurs avec un mouvement guidé et sécurisé.",
+    musclesPrincipaux: ["Pectoraux inférieurs"],
+    musclesSecondaires: ["Triceps", "Deltoïdes antérieurs"],
+    conseils: [
+      "Ajustez la hauteur du siège",
+      "Gardez les coudes à 75° du corps",
+      "Contrôlez la descente",
+    ],
+  },
+  "Pompes inclinées": {
+    nom: "Pompes inclinées",
+    description:
+      "Pompes mains surélevées sur un banc. Cible les pectoraux inférieurs et est plus accessible que les pompes classiques.",
+    musclesPrincipaux: ["Pectoraux inférieurs"],
+    musclesSecondaires: ["Triceps", "Core"],
+    conseils: [
+      "Corps aligné tête-talons",
+      "Descendez jusqu'au banc",
+      "Coudes à 45° du corps",
+    ],
+  },
+  "Écartés poulie basse": {
+    nom: "Écartés poulie basse (Cable fly)",
+    description:
+      "Écartés à la poulie basse pour cibler le haut des pectoraux avec une tension constante du bas vers le haut.",
+    musclesPrincipaux: ["Pectoraux supérieurs"],
+    musclesSecondaires: [],
+    conseils: [
+      "Légère flexion des coudes",
+      "Rejoignez les mains devant vous",
+      "Contrôlez la descente",
+    ],
+  },
+  "Développé décliné haltères": {
+    nom: "Développé décliné haltères",
+    description:
+      "Développé sur banc décliné avec haltères, ciblant les pectoraux inférieurs avec une amplitude naturelle.",
+    musclesPrincipaux: ["Pectoraux inférieurs"],
+    musclesSecondaires: ["Triceps"],
+    conseils: [
+      "Sanglezles pieds au banc",
+      "Descendez les haltères en contrôle",
+      "Rapprochez en haut du mouvement",
+    ],
+  },
+  "Écartés poulie": {
+    nom: "Écartés à la poulie (Cable crossover)",
+    description:
+      "Écartés avec câbles pour une tension constante sur les pectoraux tout au long du mouvement.",
+    musclesPrincipaux: ["Pectoraux"],
+    musclesSecondaires: [],
+    conseils: [
+      "Légère flexion des coudes",
+      "Croisez les mains devant vous",
+      "Visualisez le contraction du sternum",
+    ],
+  },
+  "Dips buste penché": {
+    nom: "Dips buste penché (pectoraux)",
+    description:
+      "Dips avec le buste incliné en avant pour cibler prioritairement les pectoraux plutôt que les triceps.",
+    musclesPrincipaux: ["Pectoraux inférieurs"],
+    musclesSecondaires: ["Triceps", "Deltoïdes"],
+    conseils: [
+      "Penchez le buste à 30-45°",
+      "Descendez jusqu'à 90° aux coudes",
+      "Coudes légèrement écartés",
+    ],
+  },
+  "Développé haltères": {
+    nom: "Développé couché haltères",
+    description:
+      "Développé couché classique avec haltères permettant une amplitude plus grande et une meilleure individualisation des bras.",
+    musclesPrincipaux: ["Pectoraux"],
+    musclesSecondaires: ["Triceps", "Deltoïdes antérieurs"],
+    conseils: [
+      "Descendez les coudes sous le banc",
+      "Rejoignez les haltères en haut",
+      "Amplitude complète",
+    ],
+  },
+  "Écartés inclinés haltères": {
+    nom: "Écartés inclinés haltères",
+    description:
+      "Écartés sur banc incliné avec haltères pour cibler le haut des pectoraux avec un étirement maximal.",
+    musclesPrincipaux: ["Pectoraux supérieurs"],
+    musclesSecondaires: [],
+    conseils: [
+      "Banc incliné à 30-45°",
+      "Amplitude complète",
+      "Charges modérées pour protéger les épaules",
+    ],
+  },
+  "Écartés poulie croisée": {
+    nom: "Écartés poulie croisée (Cable crossover)",
+    description:
+      "Exercice d'isolation des pectoraux avec câbles croisés. Excellent pour la définition et la contraction maximale.",
+    musclesPrincipaux: ["Pectoraux"],
+    musclesSecondaires: [],
+    conseils: [
+      "Croisez légèrement les mains",
+      "Prise légèrement neutre",
+      "Contraction maximale à la fermeture",
+    ],
+  },
+  "Développé décliné barre": {
+    nom: "Développé décliné barre",
+    description:
+      "Développé couché avec barre sur banc décliné. Exercice de force pour les pectoraux inférieurs.",
+    musclesPrincipaux: ["Pectoraux inférieurs"],
+    musclesSecondaires: ["Triceps"],
+    conseils: [
+      "Pieds bien ancrés",
+      "Barre descend vers le bas du sternum",
+      "Spotter recommandé",
+    ],
+  },
+
+  // ─── DOS (nouveaux) ────────────────────────────────────────────────────────
+  "Tirage vertical prise serrée": {
+    nom: "Tirage vertical prise serrée",
+    description:
+      "Tirage à la poulie haute avec prise serrée et neutre. Cible davantage la partie basse du grand dorsal.",
+    musclesPrincipaux: ["Grand dorsal (bas)"],
+    musclesSecondaires: ["Biceps", "Rhomboïdes"],
+    conseils: [
+      "Tirez jusqu'au sternum",
+      "Gardez le buste droit ou légèrement incliné",
+      "Contractez le dos en bas",
+    ],
+  },
+  "Tirage nuque machine": {
+    nom: "Tirage nuque à la machine",
+    description:
+      "Variante du tirage vertical où la barre passe derrière la nuque. Nécessite une bonne mobilité.",
+    musclesPrincipaux: ["Grand dorsal"],
+    musclesSecondaires: ["Trapèzes", "Biceps"],
+    conseils: [
+      "Nécessite une bonne mobilité d'épaules",
+      "Réservé aux pratiquants expérimentés",
+      "Amplitude controlée",
+    ],
+  },
+  "Rowing poulie basse": {
+    nom: "Rowing à la poulie basse",
+    description:
+      "Rowing assis à la poulie avec poignée neutre ou large. Travaille l'épaisseur du dos.",
+    musclesPrincipaux: ["Rhomboïdes", "Grande dorsal"],
+    musclesSecondaires: ["Biceps", "Trapèzes"],
+    conseils: [
+      "Dos droit tout au long du mouvement",
+      "Tirez les coudes en arrière",
+      "Serrez les omoplates à la fin",
+    ],
+  },
+  "Face pull": {
+    nom: "Face pull",
+    description:
+      "Tirage poulie haute vers le visage avec corde. Exercise clé pour la santé des épaules et les deltoïdes postérieurs.",
+    musclesPrincipaux: ["Deltoïdes postérieurs", "Trapèzes"],
+    musclesSecondaires: ["Rhomboïdes", "Rotateurs externes"],
+    conseils: [
+      "Tirez vers le nez ou le front",
+      "Coudes hauts et écartés",
+      "Contraction forte en fin de mouvement",
+    ],
+  },
+  "Tirage vertical prise neutre": {
+    nom: "Tirage vertical prise neutre",
+    description:
+      "Tirage à la poulie haute avec prise neutre (paumes face à face). Confortable pour les articulaires.",
+    musclesPrincipaux: ["Grand dorsal"],
+    musclesSecondaires: ["Biceps"],
+    conseils: [
+      "Tirez jusqu'au sternum",
+      "Coudes descendent le long du corps",
+      "Meilleure option si douleur aux épaules",
+    ],
+  },
+  "Pull-over haltère": {
+    nom: "Pull-over haltère",
+    description:
+      "Exercice sur banc avec un haltère tenu à deux mains. Étire et contracte le grand dorsal.",
+    musclesPrincipaux: ["Grand dorsal"],
+    musclesSecondaires: ["Pectoraux", "Triceps (longue portion)"],
+    conseils: [
+      "Gardez une légère flexion des coudes",
+      "Amplitude maximale dans l'étirement",
+      "Inspirez en descendant",
+    ],
+  },
+  "Face pull lest": {
+    nom: "Face pull lesté",
+    description:
+      "Version avancée du face pull avec charge plus importante pour renforcer les épaules postérieures.",
+    musclesPrincipaux: ["Deltoïdes postérieurs", "Trapèzes"],
+    musclesSecondaires: ["Rotateurs externes"],
+    conseils: [
+      "Coudes plus hauts que les épaules",
+      "Rotation externe maximale",
+      "Contrôle strict de la charge",
+    ],
+  },
+  "Tractions prise serrée lestées": {
+    nom: "Tractions prise serrée lestées",
+    description:
+      "Tractions avec prise rappochée et charge additionnelle. Cible le bas du grand dorsal.",
+    musclesPrincipaux: ["Grand dorsal (bas)", "Biceps"],
+    musclesSecondaires: ["Rhomboïdes"],
+    conseils: [
+      "Prise neutre ou supination",
+      "Amplitude complète",
+      "Utilisez une ceinture de lest",
+    ],
+  },
+  "Rowing haltère lourd": {
+    nom: "Rowing haltère lourd",
+    description:
+      "Rowing unilatéral avec haltère lourd pour l'épaisseur maximale du dos. Exercice de force.",
+    musclesPrincipaux: ["Grand dorsal", "Trapèzes"],
+    musclesSecondaires: ["Rhomboïdes", "Biceps"],
+    conseils: [
+      "Support solide (genou + main sur banc)",
+      "Tirez le coude vers le plafond",
+      "Ne tordez pas le buste",
+    ],
+  },
+
+  // ─── JAMBES (nouveaux) ─────────────────────────────────────────────────────
+  "Leg curl couché": {
+    nom: "Leg curl couché",
+    description:
+      "Isolation des ischios-jambiers allongé sur le ventre à la machine. Version classique du leg curl.",
+    musclesPrincipaux: ["Ischios-jambiers"],
+    musclesSecondaires: [],
+    conseils: [
+      "Hanches bien plaquées",
+      "Amplitude maximale",
+      "Contractez en position haute",
+    ],
+  },
+  "Leg curl assis": {
+    nom: "Leg curl assis",
+    description:
+      "Isolation des ischios-jambiers en position assise. Offre une tension différente du leg curl couché.",
+    musclesPrincipaux: ["Ischios-jambiers"],
+    musclesSecondaires: [],
+    conseils: [
+      "Ajustez le coussin sur les chevilles",
+      "Descendez complètement",
+      "Pas de rebond",
+    ],
+  },
+  "Fentes statiques": {
+    nom: "Fentes statiques",
+    description:
+      "Fentes fixes (pas de marche). Un pied en avant, montées et descentes sur place. Excellent pour maîtriser le mouvement.",
+    musclesPrincipaux: ["Quadriceps", "Fessiers"],
+    musclesSecondaires: ["Ischios"],
+    conseils: [
+      "Pied avant bien à plat",
+      "Genou arrière frôle le sol",
+      "Buste droit",
+    ],
+  },
+  "Mollets assis machine": {
+    nom: "Mollets assis machine",
+    description:
+      "Extension de chevilles en position assise. Cible particulièrement le soléaire, muscle profond du mollet.",
+    musclesPrincipaux: ["Soléaire"],
+    musclesSecondaires: ["Gastrocnémiens"],
+    conseils: [
+      "Paddings sur les genoux",
+      "Amplitude maximale",
+      "Tempo lent et contrôlé",
+    ],
+  },
+  "Abducteurs machine": {
+    nom: "Abducteurs machine",
+    description:
+      "Machine d'isolation pour les abducteurs (face externe des cuisses) et les fessiers moyens.",
+    musclesPrincipaux: ["Abducteurs", "Fessiers moyens"],
+    musclesSecondaires: [],
+    conseils: [
+      "Ajustez les coussins",
+      "Ouvrez lentement",
+      "Contractez en position ouverte",
+    ],
+  },
+  "Deadlift roumain haltères": {
+    nom: "Deadlift roumain haltères",
+    description:
+      "Variante du soulevé de terre roumain avec haltères. Plus accessible, permet une amplitude naturelle.",
+    musclesPrincipaux: ["Ischios-jambiers", "Fessiers", "Lombaires"],
+    musclesSecondaires: ["Trapèzes"],
+    conseils: [
+      "Dos plat impératif",
+      "Haltères proches des jambes",
+      "Poussez les hanches en arrière",
+    ],
+  },
+  "Mollets presse": {
+    nom: "Mollets à la presse",
+    description:
+      "Extension de chevilles en position couchée sur la presse à cuisses. Permet de charger lourd.",
+    musclesPrincipaux: ["Gastrocnémiens"],
+    musclesSecondaires: ["Soléaire"],
+    conseils: [
+      "Pieds en bord de plateau",
+      "Amplitude maximale",
+      "Ne verrouillez pas les genoux",
+    ],
+  },
+  "Goblet squat": {
+    nom: "Goblet Squat",
+    description:
+      "Squat avec un haltère tenu à deux mains contre la poitrine. Excellent pour la technique et la mobilité.",
+    musclesPrincipaux: ["Quadriceps", "Fessiers"],
+    musclesSecondaires: ["Core"],
+    conseils: [
+      "Haltère contre le sternum",
+      "Coudes entre les genoux en bas",
+      "Descendez profond",
+    ],
+  },
+  "Squat bulgare": {
+    nom: "Squat bulgare (Split squat)",
+    description:
+      "Squat unilatéral avec pied arrière surélevé sur un banc. Excellent pour les fessiers et l'équilibre.",
+    musclesPrincipaux: ["Quadriceps", "Fessiers"],
+    musclesSecondaires: ["Ischios", "Core"],
+    conseils: [
+      "Pied arrière sur banc ou boite",
+      "Genou avant ne dépasse pas les orteils",
+      "Descente verticale",
+    ],
+  },
+  "Fentes marchées lestées": {
+    nom: "Fentes marchées lestées",
+    description:
+      "Fentes en marchant avec barre ou haltères lourds. Exercice de force et d'hypertrophie pour jambes et fessiers.",
+    musclesPrincipaux: ["Quadriceps", "Fessiers"],
+    musclesSecondaires: ["Ischios", "Core"],
+    conseils: [
+      "Grands pas réguliers",
+      "Buste droit",
+      "Poussez par le talon de la jambe avant",
+    ],
+  },
+  "Hip thrust barre": {
+    nom: "Hip Thrust barre",
+    description:
+      "Poussée des hanches avec barre, dos sur banc. Exercice roi pour l'activation maximale des fessiers.",
+    musclesPrincipaux: ["Fessiers"],
+    musclesSecondaires: ["Ischios", "Quadriceps"],
+    conseils: [
+      "Omoplates sur le banc",
+      "Protège-barre sur les hanches",
+      "Contractez les fessiers en haut",
+    ],
+  },
+  "Presse à cuisses inclinée": {
+    nom: "Presse à cuisses inclinée",
+    description:
+      "Presse à 45° pour les quadriceps et fessiers. Placement des pieds variable pour cibler différents muscles.",
+    musclesPrincipaux: ["Quadriceps", "Fessiers"],
+    musclesSecondaires: ["Ischios"],
+    conseils: [
+      "Pieds hauts = fessiers, bas = quadriceps",
+      "Descendez jusqu'à 90°",
+      "Ne verrouillez pas les genoux",
+    ],
+  },
+
+  // ─── ÉPAULES (nouveaux) ────────────────────────────────────────────────────
+  "Élévations latérales poulie": {
+    nom: "Élévations latérales à la poulie",
+    description:
+      "Élévations latérales avec câble. Offre une tension constante tout au long du mouvement, contrairement aux haltères.",
+    musclesPrincipaux: ["Deltoïdes moyens"],
+    musclesSecondaires: [],
+    conseils: [
+      "Câble passé devant ou derrière le corps",
+      "Coude légèrement fléchi",
+      "Montez jusqu'à hauteur d'épaule",
+    ],
+  },
+  "Tirage menton poulie": {
+    nom: "Tirage menton à la poulie",
+    description:
+      "Rowing vertical avec câble vers le visage. Cible les deltoïdes et trapèzes supérieurs.",
+    musclesPrincipaux: ["Deltoïdes", "Trapèzes"],
+    musclesSecondaires: [],
+    conseils: [
+      "Prise pas trop serrée",
+      "Coudes hauts",
+      "Attention si sensibilité aux épaules",
+    ],
+  },
+  "Élévations frontales haltères": {
+    nom: "Élévations frontales haltères",
+    description:
+      "Élévations frontales avec haltères pour cibler les deltoïdes antérieurs.",
+    musclesPrincipaux: ["Deltoïdes antérieurs"],
+    musclesSecondaires: [],
+    conseils: [
+      "Montez jusqu'à hauteur des yeux",
+      "Pas de balancement du buste",
+      "Alterner ou simultané",
+    ],
+  },
+  "Élévations frontales poulie": {
+    nom: "Élévations frontales à la poulie",
+    description:
+      "Élévations frontales avec câble bas. Tension constante sur les deltoïdes antérieurs.",
+    musclesPrincipaux: ["Deltoïdes antérieurs"],
+    musclesSecondaires: [],
+    conseils: [
+      "Câble entre les jambes ou sur le côté",
+      "Bras tendus",
+      "Contrôlez la descente",
+    ],
+  },
+  "Oiseau poulie": {
+    nom: "Oiseau à la poulie (Rear delt cable fly)",
+    description:
+      "Oiseau réalisé avec les câbles croisés pour une tension constante sur les deltoïdes postérieurs.",
+    musclesPrincipaux: ["Deltoïdes postérieurs"],
+    musclesSecondaires: ["Trapèzes", "Rhomboïdes"],
+    conseils: [
+      "Câbles croisés à hauteur des yeux",
+      "Légère flexion des coudes",
+      "Tirez en arrière et en haut",
+    ],
+  },
+  "Développé Arnold": {
+    nom: "Développé Arnold",
+    description:
+      "Variante du développé épaules avec rotation des paumes. Cible les 3 faisceaux des deltoïdes.",
+    musclesPrincipaux: ["Deltoïdes (tous faisceaux)"],
+    musclesSecondaires: ["Triceps"],
+    conseils: [
+      "Rotation des paumes vers l'extérieur en montant",
+      "Amplitude complète",
+      "Contrôle du mouvement de rotation",
+    ],
+  },
+  "Rowing menton haltères": {
+    nom: "Rowing menton haltères",
+    description:
+      "Rowing vertical avec haltères. Cible les deltoïdes et trapèzes supérieurs.",
+    musclesPrincipaux: ["Deltoïdes", "Trapèzes"],
+    musclesSecondaires: [],
+    conseils: [
+      "Haltères proches du corps",
+      "Coudes hauts et écartés",
+      "Pas d'excès de charge",
+    ],
+  },
+  "Développé Arnold lourd": {
+    nom: "Développé Arnold lourd",
+    description:
+      "Version avancée du développé Arnold avec charges plus importantes pour une stimulation maximale.",
+    musclesPrincipaux: ["Deltoïdes (tous faisceaux)"],
+    musclesSecondaires: ["Triceps", "Core"],
+    conseils: [
+      "Bonne maîtrise du mouvement avant de charger",
+      "Gainage strict",
+      "Ne pas compromettre la rotation",
+    ],
+  },
+  "Face pull câble": {
+    nom: "Face pull câble",
+    description:
+      "Face pull réalisé avec câble et corde. Exercice incontournable pour la santé des épaules.",
+    musclesPrincipaux: ["Deltoïdes postérieurs", "Rotateurs externes"],
+    musclesSecondaires: ["Trapèzes", "Rhomboïdes"],
+    conseils: [
+      "Poulie à hauteur du visage",
+      "Tirez vers le nez, coudes hauts",
+      "Rotation externe en fin de mouvement",
+    ],
+  },
+  "Élévations latérales lourdes": {
+    nom: "Élévations latérales charges lourdes",
+    description:
+      "Élévations latérales avec charges importantes pour l'hypertrophie maximale des deltoïdes moyens.",
+    musclesPrincipaux: ["Deltoïdes moyens"],
+    musclesSecondaires: [],
+    conseils: [
+      "Légère triche acceptée sur les dernières reps",
+      "Coudes légèrement fléchis",
+      "Contrôle strict en descente",
+    ],
+  },
+  "Rowing menton barre": {
+    nom: "Rowing menton barre",
+    description:
+      "Rowing vertical avec barre. Version plus lourde du rowing menton, ciblant deltoïdes et trapèzes.",
+    musclesPrincipaux: ["Deltoïdes", "Trapèzes supérieurs"],
+    musclesSecondaires: ["Biceps"],
+    conseils: [
+      "Prise légèrement plus large que les épaules",
+      "Coudes au-dessus des poignets",
+      "Attention aux épaules sensibles",
+    ],
+  },
+
+  // ─── BICEPS (nouveaux) ─────────────────────────────────────────────────────
+  "Curl poulie basse": {
+    nom: "Curl à la poulie basse",
+    description:
+      "Curl biceps avec câble bas. La tension constante toute au long du mouvement stimule différemment des haltères.",
+    musclesPrincipaux: ["Biceps"],
+    musclesSecondaires: [],
+    conseils: [
+      "Coudes fixes près du corps",
+      "Supination en montant",
+      "Contraction maximale en haut",
+    ],
+  },
+  "Curl pupitre machine": {
+    nom: "Curl pupitre machine",
+    description:
+      "Curl biceps sur pupitre à la machine. Isole parfaitement le biceps en évitant tout balancement.",
+    musclesPrincipaux: ["Biceps"],
+    musclesSecondaires: [],
+    conseils: [
+      "Coudes bien positionnés sur le coussin",
+      "Amplitude complète",
+      "Descente très contrôlée",
+    ],
+  },
+  "Curl pupitre barre EZ": {
+    nom: "Curl pupitre barre EZ",
+    description:
+      "Curl sur pupitre avec barre EZ. Isolation totale du biceps avec charges confortables.",
+    musclesPrincipaux: ["Biceps"],
+    musclesSecondaires: [],
+    conseils: [
+      "Prise en supination",
+      "Ne décollez pas les coudes",
+      "Descente lente et contrôlée",
+    ],
+  },
+  "Curl incliné haltères": {
+    nom: "Curl incliné haltères",
+    description:
+      "Curl sur banc incliné à 45°. L'étirement initial maximal cible la longue portion du biceps.",
+    musclesPrincipaux: ["Biceps (longue portion)"],
+    musclesSecondaires: [],
+    conseils: [
+      "Bras complètement étendus en bas",
+      "Supination en montant",
+      "Charges modérées",
+    ],
+  },
+  "Curl marteau barre EZ": {
+    nom: "Curl marteau barre EZ",
+    description:
+      "Curl marteau avec barre EZ en prise neutre. Cible le brachial et l'avant-bras.",
+    musclesPrincipaux: ["Brachial", "Avant-bras"],
+    musclesSecondaires: ["Biceps"],
+    conseils: [
+      "Prise neutre sur la barre EZ",
+      "Coudes fixes",
+      "Bon pour l'épaisseur du bras",
+    ],
+  },
+  "Curl pupitre barre": {
+    nom: "Curl pupitre barre",
+    description:
+      "Curl sur pupitre avec barre droite. Isolation maximale du biceps avec charges importantes.",
+    musclesPrincipaux: ["Biceps"],
+    musclesSecondaires: [],
+    conseils: [
+      "Supination max en haut",
+      "Descente 3-4 secondes",
+      "Coudes plaqués sur le coussin",
+    ],
+  },
+  "Curl poulie haute": {
+    nom: "Curl poulie haute",
+    description:
+      "Curl avec câble haut des deux bras simultanément. Cible le pic du biceps avec un étirement en position haute.",
+    musclesPrincipaux: ["Biceps (courte portion)"],
+    musclesSecondaires: [],
+    conseils: [
+      "Câbles à hauteur des oreilles",
+      "Coudes fixes",
+      "Contractez fort en fin de mouvement",
+    ],
+  },
+
+  // ─── TRICEPS (nouveaux) ────────────────────────────────────────────────────
+  "Kickback haltère": {
+    nom: "Kickback haltère",
+    description:
+      "Extension triceps unilatérale penchée avec haltère. Cible la longue portion du triceps.",
+    musclesPrincipaux: ["Triceps"],
+    musclesSecondaires: [],
+    conseils: [
+      "Buste parallèle au sol",
+      "Coude fixe et en extension complète",
+      "Charges légères à modérées",
+    ],
+  },
+  "Extension haltère au-dessus tête": {
+    nom: "Extension haltère au-dessus de la tête",
+    description:
+      "Extension triceps avec un haltère tenu à deux mains, bras tendus au-dessus de la tête.",
+    musclesPrincipaux: ["Triceps (longue portion)"],
+    musclesSecondaires: [],
+    conseils: [
+      "Coudes pointés vers le plafond",
+      "Amplitude maximale vers le bas",
+      "Gainage du corps",
+    ],
+  },
+  "Extension haltère derrière la tête": {
+    nom: "Extension haltère derrière la tête",
+    description:
+      "Extension triceps avec un ou deux haltères derrière la nuque. Excellent pour la longue portion.",
+    musclesPrincipaux: ["Triceps (longue portion)"],
+    musclesSecondaires: [],
+    conseils: [
+      "Coudes près des oreilles",
+      "Descendez pour un étirement maximal",
+      "Contrôlez la remontée",
+    ],
+  },
+  "Pushdown corde": {
+    nom: "Pushdown corde",
+    description:
+      "Extension triceps à la poulie haute avec corde. La corde permet un écartement en fin de mouvement.",
+    musclesPrincipaux: ["Triceps"],
+    musclesSecondaires: [],
+    conseils: [
+      "Écartez la corde en bas",
+      "Coudes fixes",
+      "Tension maximale sous charge",
+    ],
+  },
+  "Extension poulie haute barre": {
+    nom: "Extension poulie haute barre",
+    description:
+      "Extension triceps face à la poulie haute avec barre EZ ou droite. Permet des charges lourdes.",
+    musclesPrincipaux: ["Triceps"],
+    musclesSecondaires: [],
+    conseils: ["Coudes fixes", "Extension complète", "Pas de balancement"],
+  },
+
+  // ─── ABDOS (nouveaux) ──────────────────────────────────────────────────────
+  "Crunch machine": {
+    nom: "Crunch machine",
+    description:
+      "Crunch guidé à la machine. Permet d'ajouter de la résistance aux abdominaux de manière sécurisée.",
+    musclesPrincipaux: ["Abdominaux"],
+    musclesSecondaires: [],
+    conseils: [
+      "Ajustez la hauteur du siège",
+      "Contractez fort en bas du mouvement",
+      "Contrôlez la remontée",
+    ],
+  },
+  "Crunch guidé": {
+    nom: "Crunch guidé",
+    description:
+      "Crunch sur machine guidée pour débutants. Ensures un bon alignement et une isolation abdominale.",
+    musclesPrincipaux: ["Abdominaux"],
+    musclesSecondaires: [],
+    conseils: [
+      "Mains derrière la tête sans tirer",
+      "Montez le buste, pas la tête",
+      "Expirez en contractant",
+    ],
+  },
+  "Relevé de jambes machine": {
+    nom: "Relevé de jambes machine",
+    description:
+      "Relevé de jambes sur machine ou en suspension. Cible le bas des abdominaux et le psoas.",
+    musclesPrincipaux: ["Abdominaux bas", "Psoas"],
+    musclesSecondaires: [],
+    conseils: [
+      "Dos bien appuyé",
+      "Remontez les genoux vers la poitrine",
+      "Contrôlez la descente",
+    ],
+  },
+  "Crunch poulie haute": {
+    nom: "Crunch poulie haute",
+    description:
+      "Crunch à genoux avec câble haut. Permet une grande résistance sur les abdominaux.",
+    musclesPrincipaux: ["Abdominaux"],
+    musclesSecondaires: [],
+    conseils: [
+      "Tirez avec les abdos, pas les bras",
+      "Descendez le buste vers les genoux",
+      "Contraction maximale en bas",
+    ],
+  },
+  "Gainage latéral": {
+    nom: "Gainage latéral",
+    description:
+      "Planche latérale sur le côté. Renforce les obliques et stabilisateurs du tronc.",
+    musclesPrincipaux: ["Obliques", "Core"],
+    musclesSecondaires: ["Fessiers"],
+    conseils: [
+      "Corps aligné de la tête aux pieds",
+      "Hanche ne descend pas",
+      "Respiration régulière",
+    ],
+  },
+  Crunch: {
+    nom: "Crunch",
+    description:
+      "Exercice abdominal de base. Allongé, remontez les épaules du sol en contractant les abdos.",
+    musclesPrincipaux: ["Abdominaux"],
+    musclesSecondaires: [],
+    conseils: [
+      "Mains derrière la nuque sans tirer",
+      "Regard vers le plafond",
+      "Expirez en montant",
+    ],
+  },
+  "Crunch inversé": {
+    nom: "Crunch inversé",
+    description:
+      "Crunch avec les jambes qui montent plutôt que le buste. Cible le bas des abdominaux.",
+    musclesPrincipaux: ["Abdominaux bas"],
+    musclesSecondaires: [],
+    conseils: [
+      "Mains sous les fesses pour soutien",
+      "Remontez le bassin vers le plafond",
+      "Pas d'élan",
+    ],
+  },
+  "Wheel rollout": {
+    nom: "Wheel rollout (Roue abdos)",
+    description:
+      "Extension avec roue abdominale. Un des exercices les plus exigeants pour le core.",
+    musclesPrincipaux: ["Abdominaux", "Core"],
+    musclesSecondaires: ["Lombaires", "Deltoïdes"],
+    conseils: [
+      "Commencez en position courte",
+      "Gardez le dos plat",
+      "Progressez lentement",
+    ],
+  },
+  "Mountain climbers": {
+    nom: "Mountain climbers",
+    description:
+      "Exercice dynamique en position de planche : alternez les genoux vers la poitrine. Cardio et abdos.",
+    musclesPrincipaux: ["Abdominaux", "Core"],
+    musclesSecondaires: ["Fléchisseurs de hanche", "Épaules"],
+    conseils: [
+      "Hanches stables — ne pas les lever",
+      "Rythme élevé pour la cardio",
+      "Corps gainé",
+    ],
+  },
+  "Toes to bar": {
+    nom: "Toes to bar",
+    description:
+      "Exercice en suspension à la barre : remontez les pieds jusqu'à toucher la barre. Très exigeant.",
+    musclesPrincipaux: ["Abdominaux", "Psoas"],
+    musclesSecondaires: ["Avant-bras", "Grand dorsal"],
+    conseils: [
+      "Prise ferme à la barre",
+      "Utilisez le momentum des hanches",
+      "Contrôlez la descente",
+    ],
+  },
+  "Crunch décliné lesté": {
+    nom: "Crunch décliné lesté",
+    description:
+      "Crunch sur banc décliné avec disque de poids pour résistance maximale sur les abdos.",
+    musclesPrincipaux: ["Abdominaux"],
+    musclesSecondaires: [],
+    conseils: [
+      "Tenez le disque contre la poitrine ou derrière la tête",
+      "Montée explosive",
+      "Descente contrôlée",
+    ],
+  },
+  "Russian twist lesté": {
+    nom: "Russian twist lesté",
+    description:
+      "Russian twist avec disque ou médecine-ball. Travaille les obliques avec résistance.",
+    musclesPrincipaux: ["Obliques"],
+    musclesSecondaires: ["Abdominaux"],
+    conseils: [
+      "Talons légèrement soulevés",
+      "Amplitude maximale de rotation",
+      "Contrôle du mouvement",
+    ],
+  },
+  "L-sit": {
+    nom: "L-sit",
+    description:
+      "Maintien en suspension avec les jambes tendues horizontalement. Exercice de force extrême pour le core.",
+    musclesPrincipaux: ["Abdominaux", "Fléchisseurs de hanche"],
+    musclesSecondaires: ["Triceps", "Grand dorsal"],
+    conseils: [
+      "Bras tendus, épaules basses",
+      "Jambes parallèles au sol",
+      "Progressez d'abord avec genoux fléchis",
+    ],
+  },
 };
